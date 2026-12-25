@@ -17,7 +17,7 @@ mlx-asr-pipeline = "mlx_asr_pipeline:entrypoint"
 yt-cookies = "mlx_asr_pipeline.youtube_cookies:entrypoint"
 
 [build-system]
-requires = ["uv_build>=0.13.7,<0.14.0"]
+requires = ["uv_build>=0.14.0,<0.15.0"]
 build-backend = "uv_build"
 
 [dependency-groups]
